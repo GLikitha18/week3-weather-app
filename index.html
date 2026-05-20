@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Professional Weather App</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="weather-box">
+
+            <div class="live-status">
+                <span class="dot"></span>
+                Live Weather
+            </div>
+
+            <h1>Weather App</h1>
+
+            <div class="search-box">
+
+    <input
+    type="text"
+    id="city-input"
+    placeholder="Enter city (e.g. Hyderabad)">
+
+    <button id="search-btn">
+        Search
+    </button>
+
+</div>
+
+<p id="error-message"></p>
+
+            <div class="weather-info">
+
+                <h2 id="city-name">
+                    Search Any City
+                </h2>
+
+                <img
+                id="weather-icon"
+                src="https://cdn-icons-png.flaticon.com/512/1779/1779940.png">
+
+                <h3 id="temperature">
+                    --°C
+                </h3>
+
+                <p id="condition">
+                    Weather Condition
+                </p>
+
+                <p id="humidity">
+                    Humidity : --%
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
